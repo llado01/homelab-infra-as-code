@@ -1,0 +1,19 @@
+# Inventari d'exemple. Copia'l a hosts.yml i posa-hi les dades reals.
+# hosts.yml està exclòs del repositori (.gitignore).
+all:
+  vars:
+    ansible_user: admin
+    ansible_ssh_private_key_file: ~/.ssh/id_ed25519
+  children:
+    control:
+      hosts:
+        control01:
+          ansible_host: 192.168.X.10
+    debian:
+      hosts:
+        web01:
+          ansible_host: 192.168.X.21
+    rocky:
+      hosts:
+        rocky01:
+          ansible_host: 192.168.X.31

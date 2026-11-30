@@ -1,0 +1,24 @@
+# Inventaris i secrets reals
+ansible/inventory/hosts.yml
+**/vault_pass*
+*.vault.txt
+.env
+*.env
+
+# Claus i certificats
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Còpies de seguretat i imatges
+*.vma
+*.vma.zst
+*.iso
+*.qcow2
+
+# Fitxers temporals
+*.retry
+*.log
+.DS_Store
+.vscode/
